@@ -185,7 +185,7 @@ If you know of any other tools or resources, please read the [Contribution Guide
 - [Ripserer.jl](https://github.com/mtsch/Ripserer.jl) - Flexible and efficient pure-Julia implementation of the Ripser algorithm for computing persistent homology.
 - [TDA.jl](https://github.com/wildart/TDA.jl) - Provides persistence diagrams and barcodes, nerve, and Mapper tools for topological data analysis.
 - [TDAmapper.jl](https://github.com/JuliaTDA/ToMATo.jl) - Mapper algorithm tools for Julia.
-- [ToMATo.jl](https://github.com/mtsch/ToMATo.jl) - ToMATo clustering in Julia.
+- [ToMATo.jl](https://github.com/JuliaTDA/ToMATo.jl) - ToMATo clustering in Julia.
 
 ### Matlab
 
