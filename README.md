@@ -73,7 +73,7 @@ If you know of any other tools or resources, please read the [Contribution Guide
 - [Mapper](http://diglib.eg.org/handle/10.2312/SPBG.SPBG07.091-100) ([brief summary](https://github.com/ognis1205/spark-tda/wiki/Mapper))
 - [PHrow](https://arxiv.org/pdf/1107.5665.pdf)
 - [Twist](https://www.researchgate.net/publication/228605960_Persistent_homology_computation_with_a_twist)
-- [Vineyards](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.114.5942&rep=rep1&type=pdf)
+- [Vineyards](https://www.mrzv.org/publications/vineyards/vineyards.pdf)
 - [Zigzag persistent homology](https://www.mrzv.org/publications/zigzags/socg09/)
 - [Zigzag Persistent Cohomology](https://arxiv.org/pdf/1608.06039.pdf)
 
@@ -92,7 +92,7 @@ If you know of any other tools or resources, please read the [Contribution Guide
 - [Topological Data Analysis for Genomics and Evolution](https://www.cambridge.org/core/books/topological-data-analysis-for-genomics-and-evolution/FCC8429FAD2B5D1525AEA47A8366D6EB) - Raul Rabadan, Andrew J. Blumberg.
 - [Topological Data Analysis for Scientific Visualization](https://www.springer.com/gp/book/9783319715063) - Julien Tierny.
 - :open_book: [Topological Deep Learning](https://github.com/pyt-team/tdlbook) - Michael T. Schaub, Yu Zhu, Jean-Baptiste Seby, T. Mitchell Roddenberry, Santiago Segarra.
-- :open_book: [Topological Methods for 3D Point Cloud Processing](https://www-users.cse.umn.edu/~beksi001/publications/topological_methods_for_3d_point_cloud_processing.pdf) - William Joseph Beksi.
+- :open_book: [Topological Methods for 3D Point Cloud Processing](https://hdl.handle.net/11299/201078) - William Joseph Beksi.
 - :open_book: [Topology for Computing](https://api.pageplace.de/preview/DT0400.9780511081309_A23689237/preview-9780511081309_A23689237.pdf) - Afra J. Zomorodian.
 - [Topological Methods in Data Analysis and Visualization: Theory, Algorithms, and Applications](https://www.springer.com/gp/book/9783642150135)
 - [Topological Methods in Data Analysis and Visualization: Theory, Algorithms, and Applications II](https://www.springer.com/gp/book/9783642231742)
@@ -128,7 +128,7 @@ If you know of any other tools or resources, please read the [Contribution Guide
 
 ### Courses
 
-- [Applied Algebraic Topology Seminars](https://topology.ima.umn.edu/seminars)
+- [Applied Algebraic Topology Seminars](https://researchseminars.org/series/AATRN)
 - [Computational Topology and Data Analysis](http://web.cse.ohio-state.edu/~dey.8/course/CTDA/CTDA.html) - Course is not active, but the course notes are useful.
 - [Topological Data Analysis](http://www.enseignement.polytechnique.fr/informatique/INF556/#Synopsis) - Course is not active, but the course notes are useful.
 - [Topics in topology: Scientific and engineering applications of algebraic topology](http://homepage.math.uiowa.edu/~idarcy/AT/prelectures.html) - 2013 lecture series.
@@ -149,7 +149,7 @@ If you know of any other tools or resources, please read the [Contribution Guide
 - [Hera](https://github.com/anigmetov/hera) - Software for bottleneck and Wasserstein distances between persistence diagrams.
 - [HomCloud](https://homcloud.dev/index.en.html) - Persistent homology software with a Python interface, used especially for scientific and materials-data analysis.
 - [RIVET](https://github.com/rivetTDA/rivet) - Visualization and analysis of two-parameter persistent homology with a [Python API](https://github.com/rivetTDA/rivet-python/).
-- [TdaToolbox](https://github.com/Coricos/TdaToolbox) - Tools that may be applied to data science in general.
+- [TdaToolbox](https://github.com/merylldindin/topologyx) - Tools that may be applied to data science in general.
 
 ## Frameworks and Libs
 
@@ -157,7 +157,7 @@ If you know of any other tools or resources, please read the [Contribution Guide
 
 - [Aleph](https://github.com/Pseudomanifold/Aleph) - Versatile C++ library for persistent homology, intersection homology, and diverse scientific data formats.
 - [Ctl](https://github.com/appliedtopology/ctl) - C++11 library for building neighborhood graphs and cellular complexes, computing persistent homology over finite fields, and running parallel algorithms for homology. Can be used with C++, Python, MATLAB, and R.
-- [Cubical Ripser](https://github.com/shizuo-kaji/CubicalRipser_3dim) - Software for computing persistent homology of cubical complexes, especially useful for image and volume data.
+- [Cubical Ripser](https://github.com/shizuo-kaji/CubicalRipser) - Software for computing persistent homology of cubical complexes, especially useful for image and volume data.
 - [Dionysus](http://mrzv.org/software/dionysus/) - Computing persistent (co)homology, including persistent cohomology, vineyards, and zigzag persistent homology algorithms.
 - [DIPHA](https://github.com/DIPHA/dipha) - Distributed persistent homology computation with MPI support.
 - [Flagser](https://github.com/luetge/flagser) - Computes homology of directed flag complexes.
@@ -185,7 +185,7 @@ If you know of any other tools or resources, please read the [Contribution Guide
 - [PersistenceDiagrams.jl](https://github.com/mtsch/PersistenceDiagrams.jl) - Types and utilities for working with persistence diagrams in Julia.
 - [Ripserer.jl](https://github.com/mtsch/Ripserer.jl) - Flexible and efficient pure-Julia implementation of the Ripser algorithm for computing persistent homology.
 - [TDA.jl](https://github.com/wildart/TDA.jl) - Provides persistence diagrams and barcodes, nerve, and Mapper tools for topological data analysis.
-- [TDAmapper.jl](https://github.com/mtsch/TDAmapper.jl) - Mapper algorithm tools for Julia.
+- [TDAmapper.jl](https://github.com/JuliaTDA/ToMATo.jl) - Mapper algorithm tools for Julia.
 - [ToMATo.jl](https://github.com/mtsch/ToMATo.jl) - ToMATo clustering in Julia.
 
 ### Matlab
@@ -201,7 +201,7 @@ If you know of any other tools or resources, please read the [Contribution Guide
 - [giotto-ph](https://pypi.org/project/giotto-ph/) - High-performance persistent homology backend for Vietoris-Rips filtrations.
 - [Giotto-TDA](https://giotto-ai.github.io/gtda-docs/) - A `scikit-learn`-compatible library for end-to-end topological machine learning, including Mapper, persistent homology, vectorization methods for persistence diagrams, and preprocessing components for time series, graphs, images, and point clouds ([paper](https://openreview.net/forum?id=fjQtZJOCTXf)).
 - [GUDHI](https://gudhi.inria.fr/) - Geometry Understanding in Higher Dimensions, with a Python interface.
-- [KeplerMapper](https://github.com/MLWave/kepler-mapper) - TDA Mapper algorithm for visualization of high-dimensional data. It can use Scikit-Learn API-compatible clustering and scaling algorithms.
+- [KeplerMapper](https://github.com/scikit-tda/kepler-mapper) - TDA Mapper algorithm for visualization of high-dimensional data. It can use Scikit-Learn API-compatible clustering and scaling algorithms.
 - [Knotter](https://github.com/rosinality/knotter) - Implementation of the Mapper algorithm for TDA.
 - [Mapper Implementation](https://github.com/ksanjeevan/mapper-tda) - Topological data analysis for high-dimensional dataset exploration.
 - [MoguTDA](https://github.com/stephenhky/MoguTDA) - Numerical calculation of algebraic topology for TDA, including simplicial complexes and estimates of homology and Betti numbers.
@@ -218,7 +218,7 @@ If you know of any other tools or resources, please read the [Contribution Guide
 - [tda-mapper](https://github.com/lucasimi/tda-mapper-python) - Scalable scikit-learn-compatible implementation of the Mapper algorithm with Plotly/PyVis visualizations and an interactive web app.
 - [teaspoon](https://github.com/TeaspoonTDA/teaspoon) - Comprehensive Python library for Topological Signal Processing (TSP), time-series analysis via Takens' embedding, and persistence vectorization.
 - [TMAP](https://tmap.readthedocs.org) - Population-scale microbiome data analysis.
-- [TopoBenchmarkX](https://github.com/pyt-team/TopoBenchmarkX) - A modular benchmarking library for topological deep learning on graphs and higher-order topological domains.
+- [TopoBenchmarkX](https://github.com/geometric-intelligence/topobench) - A modular benchmarking library for topological deep learning on graphs and higher-order topological domains.
 - [TopoDrift](https://github.com/FranzuBaren/topodrift) - Open benchmark for topological drift detection: evaluates persistent homology against KS/MMD/PSI on 7 regime types invisible to classical statistics.
 - [TopoModelX](https://github.com/pyt-team/TopoModelX) - A Python library for topological deep learning using PyTorch, supporting simplicial, cellular, and hypergraph neural networks.
 - [TopoNetX](https://github.com/pyt-team/TopoNetX) - A Python library for computing and machine learning on topological domains (simplicial complexes, cell complexes, and combinatorial complexes).
@@ -235,7 +235,7 @@ If you know of any other tools or resources, please read the [Contribution Guide
 - [ripserr](https://github.com/tdaverse/ripserr) - R interface to Ripser and Cubical Ripser for persistent homology of point-cloud, image, and volume data.
 - [TDA](https://cran.r-project.org/web/packages/TDA/) - Tools for statistical analysis of persistent homology and density clustering.
 - [TDAmapper](https://github.com/paultpearson/TDAmapper/) - R package for using discrete Morse theory to analyze a dataset with the Mapper algorithm described in Singh, Mémoli, and Carlsson (2007).
-- [TDAstats](https://github.com/rrrlw/TDAstats) - Computing persistent homology.
+- [TDAstats](https://github.com/tdaverse/TDAstats) - Computing persistent homology.
 - [TDAvec](https://cran.r-project.org/web/packages/TDAvec/) - Vector summaries of persistence diagrams for use in statistical and machine-learning workflows.
 - [tdaverse](https://github.com/tdaverse/tdaverse) - Collection of R packages for topological data analysis.
 
@@ -282,7 +282,6 @@ If you know of any other tools or resources, please read the [Contribution Guide
 - [An Algebraic Geometry Perspective on Topological Data Analysis](https://sinews.siam.org/Details-Page/an-algebraic-geometry-perspective-on-topological-data-analysis)
 - [Theory and applications of topological data analysis](https://datawarrior.wordpress.com/category/tda/)
 - [Topological Data Analysis](https://people.clas.ufl.edu/peterbubenik/intro-to-tda/) - UFL.
-- [Topological Data Analysis](https://researcher.watson.ibm.com/researcher/view_group.php?id=6585) - IBM.
 - [Topological Data Analysis - A Very Short Introduction](https://medium.com/@varad.deshmukh/topological-data-analysis-a-very-short-introduction-611d3238a0bd)
 - [Topological Data Analysis for Data Professionals](https://www.kdnuggets.com/2018/01/topological-data-analysis.html)
 
