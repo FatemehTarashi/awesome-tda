@@ -4,7 +4,8 @@ A curated list of [Topological Data Analysis (TDA)](https://en.wikipedia.org/wik
 
 If you know of any other tools or resources, please read the [Contribution Guidelines](https://github.com/FatemehTarashi/awesome-tda/blob/master/CONTRIBUTING.md) and feel free to open a pull request or issue.
 
-## Quick Start: Which Library Should I Use?
+<details>
+<summary><strong>Quick Start: Which Library Should I Use?</strong></summary>
 
 - **General-purpose Persistent Homology & filtrations (Python / C++):** [GUDHI](#python) or [Ripser.py](#python)
 - **GPU-accelerated Vietoris-Rips computations:** [ripser++](#c)
@@ -14,7 +15,10 @@ If you know of any other tools or resources, please read the [Contribution Guide
 - **Topological Deep Learning (graphs, simplicial & cell complexes):** [TopoNetX](#python) and [TopoModelX](#python)
 - **High-dimensional data exploration (Mapper):** [KeplerMapper](#python) or [tda-mapper](#python)
 
-## Library Comparison
+</details>
+
+<details>
+<summary><strong>Library Comparison Matrix (Python / C++ / PyTorch)</strong></summary>
 
 | Library | Language / Interface | Core Capabilities | GPU / Autodiff | Best For |
 | :--- | :--- | :--- | :--- | :--- |
@@ -27,12 +31,12 @@ If you know of any other tools or resources, please read the [Contribution Guide
 | [teaspoon](https://github.com/TeaspoonTDA/teaspoon) | Python | Takens' embedding, persistence vectorization | CPU | Time-series & signal processing |
 | [tda-mapper](https://github.com/lucasimi/tda-mapper-python) | Python | Scalable `scikit-learn`-compatible Mapper + Plotly/PyVis | CPU | Interactive exploration of high-dim datasets |
 
+</details>
+
 ## Contents
 
 <!--lint disable no-missing-blank-lines alphabetize-lists list-item-punctuation-->
 
-- [Quick Start: Which Library Should I Use?](#quick-start-which-library-should-i-use)
-- [Library Comparison](#library-comparison)
 - [Theory](#theory)
   - [Algorithms](#algorithms)
   - [Books](#books)
