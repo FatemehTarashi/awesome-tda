@@ -73,7 +73,7 @@ If you know of any other tools or resources, please read the [Contribution Guide
 - [Mapper](http://diglib.eg.org/handle/10.2312/SPBG.SPBG07.091-100) ([brief summary](https://github.com/ognis1205/spark-tda/wiki/Mapper))
 - [PHrow](https://arxiv.org/pdf/1107.5665.pdf)
 - [Twist](https://www.researchgate.net/publication/228605960_Persistent_homology_computation_with_a_twist)
-- [Vineyards](https://www.mrzv.org/publications/vineyards/vineyards.pdf)
+- [Vineyards](https://www.mrzv.org/publications/vineyards)
 - [Zigzag persistent homology](https://www.mrzv.org/publications/zigzags/socg09/)
 - [Zigzag Persistent Cohomology](https://arxiv.org/pdf/1608.06039.pdf)
 
@@ -128,7 +128,6 @@ If you know of any other tools or resources, please read the [Contribution Guide
 
 ### Courses
 
-- [Applied Algebraic Topology Seminars](https://researchseminars.org/series/AATRN)
 - [Computational Topology and Data Analysis](http://web.cse.ohio-state.edu/~dey.8/course/CTDA/CTDA.html) - Course is not active, but the course notes are useful.
 - [Topological Data Analysis](http://www.enseignement.polytechnique.fr/informatique/INF556/#Synopsis) - Course is not active, but the course notes are useful.
 - [Topics in topology: Scientific and engineering applications of algebraic topology](http://homepage.math.uiowa.edu/~idarcy/AT/prelectures.html) - 2013 lecture series.
