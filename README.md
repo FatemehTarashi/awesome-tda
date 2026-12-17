@@ -70,7 +70,7 @@ If you know of any other tools or resources, please read the [Contribution Guide
 ### Algorithms
 
 - [Chunk](https://www.researchgate.net/publication/235766026_Clear_and_Compress_Computing_Persistent_Homology_in_Chunks) - Fast computation of persistent homology with small memory footprint.
-- [Mapper](http://diglib.eg.org/handle/10.2312/SPBG.SPBG07.091-100) ([brief summary](https://github.com/ognis1205/spark-tda/wiki/Mapper))
+<!-- - [Mapper](http://diglib.eg.org/handle/10.2312/SPBG.SPBG07.091-100) ([brief summary](https://github.com/ognis1205/spark-tda/wiki/Mapper))-->
 - [PHrow](https://arxiv.org/pdf/1107.5665.pdf)
 - [Twist](https://www.researchgate.net/publication/228605960_Persistent_homology_computation_with_a_twist)
 - [Vineyards](https://www.mrzv.org/publications/vineyards)
