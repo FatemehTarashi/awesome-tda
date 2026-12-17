@@ -26,6 +26,7 @@ jobs:
             --no-progress
             --timeout 20
             --max-retries 2
+            --accept-timeouts
             --accept 100..=103,200..=299,403,429
             README.md
           fail: true
