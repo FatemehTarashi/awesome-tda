@@ -260,6 +260,7 @@ If you know of any other tools or resources, please read the [Contribution Guide
 - [A Topology Layer for Machine Learning](https://arxiv.org/abs/1905.12200)
 - [Architectures of Topological Deep Learning: A Survey on Topological Neural Networks](https://arxiv.org/abs/2304.10031) - Papillon, Sanborn, Hajij, Miolane.
 - [Cellular Complex Networks: Beyond Graph Neural Networks](https://arxiv.org/abs/2010.00743) - Bodnar, Frasca, Wang, Otter, Montufar, Lio.
+- [Empirical Evidence for Simply Connected Decision Regions in Image Classifiers](https://arxiv.org/abs/2605.06380) - Swaminathan, Akgün.
 - [From Topological Data Analysis to Deep Learning: No Pain No Gain](https://towardsdatascience.com/from-tda-to-dl-d06f234f51d)
 - [How TDA and Machine Learning Enhance Each Other](https://www.ayasdi.com/blog/bigdata/how-tda-and-machine-learning-enhance-each-other/)
 - [Machine Learning Explanations with Topological Data Analysis](https://sauln.github.io/blog/tda_explanations/)
