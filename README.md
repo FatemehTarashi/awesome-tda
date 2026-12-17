@@ -297,7 +297,6 @@ If you know of any other tools or resources, please read the [Contribution Guide
 ## Events
 
 - [Applied Algebraic Topology Research Network Calendar](https://appliedtopology.org/) - Community announcements for applied topology, TDA, workshops, schools, and related opportunities.
-- [Conferences and workshops](https://people.clas.ufl.edu/peterbubenik/conferences/) - Curated list of TDA, applied topology, and computational topology events.
 - [CG Week / Symposium on Computational Geometry](https://www.computational-geometry.org/cg-week/) - Annual computational geometry conference series; includes computational topology, topological data analysis, and related workshops.
 
 ### 2027
