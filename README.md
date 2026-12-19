@@ -53,6 +53,7 @@ If you know of any other tools or resources, please read the [Contribution Guide
   - [Matlab](#matlab)
   - [Python](#python)
   - [R](#r)
+  - [Rust](#rust)
   - [Spark](#spark)
 - [Useful Links](#useful-links)
   - [Applications (Bioinformatics, Brain Networks & Vision)](#applications-bioinformatics-brain-networks--vision)
@@ -237,6 +238,10 @@ If you know of any other tools or resources, please read the [Contribution Guide
 - [TDAstats](https://github.com/tdaverse/TDAstats) - Computing persistent homology.
 - [TDAvec](https://cran.r-project.org/web/packages/TDAvec/) - Vector summaries of persistence diagrams for use in statistical and machine-learning workflows.
 - [tdaverse](https://github.com/tdaverse/tdaverse) - Collection of R packages for topological data analysis.
+
+### Rust
+
+- [cocycle-rs](https://github.com/Aequiludium/cocycle-rs) - Topological data analysis in pure Rust: Vietoris–Rips persistence and persistence-diagram descriptors.
 
 ### Spark
 
