@@ -201,6 +201,7 @@ If you know of any other tools or resources, please read the [Contribution Guide
 - [giotto-ph](https://pypi.org/project/giotto-ph/) - High-performance persistent homology backend for Vietoris-Rips filtrations.
 - [Giotto-TDA](https://giotto-ai.github.io/gtda-docs/) - A `scikit-learn`-compatible library for end-to-end topological machine learning, including Mapper, persistent homology, vectorization methods for persistence diagrams, and preprocessing components for time series, graphs, images, and point clouds ([paper](https://openreview.net/forum?id=fjQtZJOCTXf)).
 - [GUDHI](https://gudhi.inria.fr/) - Geometry Understanding in Higher Dimensions, with a Python interface.
+- [HomologyLab](https://github.com/amlakbekaluachule/homologylab) - Persistent homology engine from scratch in NumPy: Betti numbers, Vietoris-Rips filtrations, persistence diagrams, exact bottleneck and Wasserstein distances, with tests and an interactive browser demo.
 - [KeplerMapper](https://github.com/scikit-tda/kepler-mapper) - TDA Mapper algorithm for visualization of high-dimensional data. It can use Scikit-Learn API-compatible clustering and scaling algorithms.
 - [Knotter](https://github.com/rosinality/knotter) - Implementation of the Mapper algorithm for TDA.
 - [Mapper Implementation](https://github.com/ksanjeevan/mapper-tda) - Topological data analysis for high-dimensional dataset exploration.
